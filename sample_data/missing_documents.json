@@ -1,0 +1,9 @@
+{
+  "scenario": "Missing bank proof",
+  "expected_status": "PENDING",
+  "documents_to_upload": [
+    "Company registration document",
+    "Tax registration certificate"
+  ],
+  "expected_reason": "Bank proof is missing; request it from the vendor."
+}

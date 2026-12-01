@@ -1,0 +1,22 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.env
+.streamlit/secrets.toml
+.DS_Store
+*.log
+
+# Local backup and development-only files
+app_backup_*.py
+app_before_*.py
+ocr_utils_backup.py
+app_code.txt
+ocr_test.pdf
+
+# Local generated folders
+screenshots/

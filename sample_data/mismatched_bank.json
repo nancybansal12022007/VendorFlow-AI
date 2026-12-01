@@ -1,0 +1,7 @@
+{
+  "scenario": "Bank account holder differs from registered vendor name",
+  "expected_status": "PENDING",
+  "vendor_name": "Northstar Technologies Pvt Ltd",
+  "bank_account_holder": "Other Business Services Ltd",
+  "expected_reason": "Flag for manual review; do not automatically reject."
+}
